@@ -19,3 +19,4 @@ check_models.py
 .vscode/
 .idea/
 *.log
+.vercel

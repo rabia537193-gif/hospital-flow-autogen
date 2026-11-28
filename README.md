@@ -2,7 +2,9 @@
 
 Multi-agent decision-support system built with **AutoGen AgentChat**, **FastAPI**, and **Groq** to analyze hospital bed occupancy, nursing staffing gaps, ED queue/boarding pressure, missing operational data, and 4-hour admission surges.
 
+**Live App (Vercel):** [https://hospital-flow-autogen.vercel.app](https://hospital-flow-autogen.vercel.app)
 **Repository:** [https://github.com/rabia537193-gif/hospital-flow-autogen](https://github.com/rabia537193-gif/hospital-flow-autogen)
+
 
 ## 🎥 Demo Video
 - **[Watch Full Walkthrough & Live Demo on Google Drive](https://drive.google.com/file/d/1cgVezc9SNgmzaNN3BshPrSi6uB0HD1bb/view?usp=sharing)**
@@ -55,8 +57,7 @@ Bash
 python -m venv .venv
 # Windows:
 .venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
+
 3. **Install dependencies**
 
 Bash
@@ -82,7 +83,7 @@ python app.py
 
 ---
 
-### GitHub Par Push Karne Ki Commands
+### GitHub Commands
 
 PowerShell mein `hospital-flow-autogen` folder ke andar yeh commands chala dein:
 
